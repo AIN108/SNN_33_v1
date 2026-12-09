@@ -4,6 +4,7 @@
 *.mex*
 *.m~
 *.slxc
+*.slx.original
 *.pcode
 
 # Simulink

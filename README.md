@@ -16,7 +16,7 @@
 
 ```
 SNN_33_v1/
-├── slprj/                          # Simulink 프로젝트 캐시
+├── slprj/                          # Simulink 프로젝트 캐시 (실행 시 자동 생성, 저장소에서 추적하지 않음)
 ├── model_setup4.m                  # 학습 모델 파라미터 초기화
 ├── model_setup_test.m              # 테스트 모델 파라미터 초기화
 │
